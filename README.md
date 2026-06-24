@@ -25,7 +25,4 @@ conda activate hic_practice
 
 ## Данные
 
-Сырые риды: `https://genedev.bionet.nsc.ru/ftp/_RawReads/`  
-Готовые BAM для day3: `https://genedev.bionet.nsc.ru/ftp/by_User/DashaPanchenko/OMICS_course_spring_2026/day3/alignments/`
-
-> Исходные данные и результаты в репозитории не хранятся.
+Исходные данные и результаты в репозитории не хранятся.
